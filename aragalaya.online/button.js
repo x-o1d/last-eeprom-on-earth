@@ -72,9 +72,7 @@ export const disconnectButton = () => {
 disconnectButton();
 
 export const skipIntroButton = (element) => {
-    return new Promise(resolve => {
-        element.addEventListener("click", () => {
-            resolve();
-        })
+    element.addEventListener("click", () => {
+        console.log('hello')
     })
 }

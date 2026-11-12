@@ -6,6 +6,7 @@ const splashText1 = document.querySelectorAll('#splash1')[0];
 const splashText2 = document.querySelectorAll('#splash2')[0];
 const overlayButton1 = document.querySelectorAll('#overlay-button1')[0];
 const overlayButton2 = document.querySelectorAll('#overlay-button2')[0];
+const overlayButton3 = document.querySelectorAll('#overlay-button3')[0];
 const dialog = document.querySelectorAll('.dialog')[0];
 const overlay = document.querySelectorAll('.overlay')[0];
 const matrixViewport = document.querySelectorAll('.matrix-viewport')[0];
@@ -36,6 +37,7 @@ export const splashScene1 = async () => {
     console.log(fontSize);
     showHide(overlayButton1, false);
     showHide(overlayButton2, false);
+    
     splashText1.firstChild.innerHTML = '';
     splashText1.lastChild.innerHTML = '';
     splashText2.firstChild.innerHTML = '';
@@ -44,6 +46,7 @@ export const splashScene1 = async () => {
     await typewriter(splashText2,1);
     showHide(overlayButton1, true);
     showHide(overlayButton2, true);
+    showHide(overlayButton3, true);
 }
 
 export const splashScene2 = async () => {
