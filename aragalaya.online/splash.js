@@ -49,6 +49,10 @@ export const splashScene1 = async () => {
     showHide(overlayButton3, true);
 }
 
+export const noSplash = async () => {
+    
+}
+
 export const splashScene2 = async () => {
     // const skipIntroPromise = null;
     // if(localStorage.setItem('intro-viewed')) {
