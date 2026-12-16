@@ -6,7 +6,7 @@ export const highlight = async (element, zoom, zoomOffset) => {
         root: null,
         rootMargin: "200px",
         scrollMargin: "0px",
-        threshold: 0.3,
+        threshold: 0.2,
     };
 
     await (new Promise(resolve => {
